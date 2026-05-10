@@ -1,0 +1,13 @@
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# Git noise
+*.log
+
+# Docker/runtime junk
+docker-compose.override.yml
+
+# Optional temp files
+tmp/
+temp/
